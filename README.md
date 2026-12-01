@@ -6,7 +6,7 @@
 </p>
 
 <p align="center">
-  Test pratique ING-03 – 2027 · Étude de prévision hebdomadaire du nombre de missions d'ambulance par zone géographique, dans le but d'anticiper la demande et de faciliter la planification des ressources.
+  Étude de prévision hebdomadaire du nombre de missions d'ambulance par zone géographique, dans le but d'anticiper la demande et de faciliter la planification des ressources.
 </p>
 
 <p align="center">
