@@ -1,12 +1,12 @@
 # Prévision de la demande de missions – AmbuLink
-**Test pratique ING-03 – 2027
+
 
 <p align="center">
   <strong>Forecasting · Time Series Analysis · Decision Support</strong>
 </p>
 
 <p align="center">
-  Étude de prévision hebdomadaire du nombre de missions d'ambulance par zone géographique, dans le but d'anticiper la demande et de faciliter la planification des ressources.
+  Test pratique ING-03 – 2027 · Étude de prévision hebdomadaire du nombre de missions d'ambulance par zone géographique, dans le but d'anticiper la demande et de faciliter la planification des ressources.
 </p>
 
 <p align="center">
